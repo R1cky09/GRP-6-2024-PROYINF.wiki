@@ -1,3 +1,12 @@
+
+![Modelo de dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/assets/93794058/ac85ff38-de80-48ea-87b0-b5103364f85d)
+
+
+
+
+
+
+
 Elementos a incluir:
 
 -Imagen Médica: Clase central que representa las imágenes obtenidas del sistema DICOM.
