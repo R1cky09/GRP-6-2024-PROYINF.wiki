@@ -1,10 +1,5 @@
 
-![Modelo de dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/assets/93794058/ac85ff38-de80-48ea-87b0-b5103364f85d)
-
-
-
-
-
+![Modelo de dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/assets/93794058/a2f6b893-fed7-4a4d-8af6-8837b5356e1d)
 
 
 Elementos a incluir:
