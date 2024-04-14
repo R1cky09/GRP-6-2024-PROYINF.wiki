@@ -2,7 +2,7 @@
 ![Modelo de dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/assets/93794058/a2f6b893-fed7-4a4d-8af6-8837b5356e1d)
 
 
-Elementos a incluir:
+Elementos:
 
 -Imagen Médica: Clase central que representa las imágenes obtenidas del sistema DICOM.
 -Visualización: Define las diferentes formas en que se puede presentar una imagen (por ejemplo, cambio de contraste, imagen en negativo, uso de mapas de colores).
