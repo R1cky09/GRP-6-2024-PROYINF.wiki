@@ -2,8 +2,7 @@ Welcome to the GRP-6-2024-PROYINF wiki!
 
 Los elementos trabajados son los siguientes:
 
-	Objetivos 
-	Criterios de éxito
-	Actores relevantes : Cada actor debe ser descrito, explicado, justificado. 
-	Diagrama de contexto : Debe ser descrito y explicado, para evitar interpretación errónea. Si es necesario indicar los supuestos considerados.
-	Modelo de dominio : Debe ser descrito y explicado, para evitar interpretación errónea. Si es necesario indicar los supuestos considerados.
+* [Objetivos y Criterios de Éxito](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Objetivos-y-criterios-de-éxito)
+* [Actores Relevantes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Actores-Relevantes): Apartado para describir los usuarios que utilizan el programa.
+* [Diagrama de Contexto](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Diagrama-de-Contexto): Diagrama que ayuda a entender los fundamentos principales del programa.
+* [Modelo de Dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Modelo-de-dominio): Elaborar una relación a partir de los conceptos que se utilizarán en el programa.
