@@ -6,3 +6,5 @@ Los elementos trabajados son los siguientes:
 * [Actores Relevantes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Actores-Relevantes): Apartado para describir los usuarios que utilizan el programa.
 * [Diagrama de Contexto](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Diagrama-de-Contexto): Diagrama que ayuda a entender los fundamentos principales del programa.
 * [Modelo de Dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Modelo-de-dominio): Elaborar una relación a partir de los conceptos que se utilizarán en el programa.
+* [Diagramas de secuencia](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Diagramas-de-secuencia)
+* [MVC](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/MVC)
