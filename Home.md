@@ -9,4 +9,4 @@ Los elementos trabajados son los siguientes:
 * [Diagramas de secuencia](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Diagramas-de-secuencia): Apartado que ilustra eventos de entrada y salida
 relacionados con el sistema en discusión.
 * [MVC](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/MVC): Patrón de diseño que trata de la separación de componentes de un sistema según su propósito.
-* [Resultados Finales]{https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Resultados-Finales}: Apartado que muestra los últimos comentarios y apreciaciones respecto al desarrollo del proyecto.
+* [Resultados Finales](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Resultados-Finales): Apartado que muestra los últimos comentarios y apreciaciones respecto al desarrollo del proyecto.
