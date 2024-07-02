@@ -1,0 +1,9 @@
+* **Aspectos trabajados:** Dentro de los aspectos trabajados dentro del proyecto, se considera sustancialmente que como equipo trabajamos en base a las historias de usuario, donde las primeras fueron levantadas al comienzo del mismo, donde luego se fueron creando nuevas historias de acorde a nuevas funcionalidades o parámetros que encontramos interesantes para agregar. Si bien están definidas todas las historias de usuario que están aplicadas en el proyecto, existieron algunas ideas que no se llevaron a cabo sea por tiempo o por dificultad.
+También es importante considerar que los objetivos en su gran mayoría fueron planteados y realizados de manera exitosa, cumpliendo así el objetivo y la tarea principal que buscaba el cliente en términos de características
+
+* El proyecto fue un éxito, ya que se cumple con los parámetros pedidos por el cliente, tomando en cuenta la parametrización de colores de las imágenes entregadas en el archivo DICOM para manejar contraste, negatividad y configurar un color específico.
+
+* El resultado del proyecto fue gracias a los siguientes puntos:
+    * Organización y reuniones de equipo: Constantemente fuimos revisando y anotando los puntos a completar y lo que ya habíamos finalizado, generando así plazos y pautas acerca de como realizaríamos el trabajo.
+    * Entendimiento de las necesidades del cliente: Ante la exposición del cliente, estuvimos siempre enfocados a sus necesidades y a lo que comentó respecto a lo mismo.
+    * Aplicación de contenidos vistos en clases: En base a lo visto en clases, se fue aplicando tanto la teoría como la práctica acerca de 
