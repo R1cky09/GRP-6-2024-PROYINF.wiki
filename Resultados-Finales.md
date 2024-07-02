@@ -6,4 +6,4 @@ También es importante considerar que los objetivos en su gran mayoría fueron p
 * El resultado del proyecto fue gracias a los siguientes puntos:
     * Organización y reuniones de equipo: Constantemente fuimos revisando y anotando los puntos a completar y lo que ya habíamos finalizado, generando así plazos y pautas acerca de como realizaríamos el trabajo.
     * Entendimiento de las necesidades del cliente: Ante la exposición del cliente, estuvimos siempre enfocados a sus necesidades y a lo que comentó respecto a lo mismo.
-    * Aplicación de contenidos vistos en clases: En base a lo visto en clases, se fue aplicando tanto la teoría como la práctica acerca de 
+    * Aplicación de contenidos vistos en clases: En base a lo visto en clases, se fue aplicando tanto la teoría como la práctica acerca de los contenidos y las buenas técnicas de resolución de este tipo de problemas, considerando ambientes reales e ideales. 
