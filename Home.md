@@ -14,3 +14,4 @@ relacionados con el sistema en discusión.
 Desde INF-225, se añaden las siguientes características:
 
 * [Autoevaluación del Proyecto](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Autoevaluación-de-Proyecto): Autoevaluación del estado del proyecto en base al modelo SEMAT.
+* [Alpha Prioritario](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Alphas-Prioritarios): Alphas prioritarios en el desarrollo y funcionamiento del proyecto.
