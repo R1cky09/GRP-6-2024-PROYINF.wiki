@@ -1,6 +1,6 @@
 Welcome to the GRP-6-2024-PROYINF wiki!
 
-Los elementos trabajados son los siguientes:
+Los elementos trabajados en INF-236 son los siguientes:
 
 * [Objetivos y Criterios de Éxito](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Objetivos-y-criterios-de-éxito)
 * [Actores Relevantes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Actores-Relevantes): Apartado para describir los usuarios que utilizan el programa.
@@ -10,3 +10,7 @@ Los elementos trabajados son los siguientes:
 relacionados con el sistema en discusión.
 * [MVC](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/MVC): Patrón de diseño que trata de la separación de componentes de un sistema según su propósito.
 * [Resultados Finales](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Resultados-Finales): Apartado que muestra los últimos comentarios y apreciaciones respecto al desarrollo del proyecto.
+
+Desde INF-225, se añaden las siguientes características:
+
+* [Autoevaluación del Proyecto](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Autoevaluación-de-Proyecto): Autoevaluación del estado del proyecto en base al modelo SEMAT.
