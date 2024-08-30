@@ -22,7 +22,7 @@
 - **Impacto**: Alto.
 - **Probabilidad de Ocurrencia**: Media.
 - **Medidas de Mitigación**: Planificación detallada y asignación adecuada de recursos.
-- **Estado del Riesgo**: No activo y no mitigado.
+- **Estado del Riesgo**: No activo.
 
 ### 4. Incumplimiento de las regulaciones de seguridad de datos
 - **Descripción**: Falta de cumplimiento con las normativas de seguridad para el manejo de datos médicos.
