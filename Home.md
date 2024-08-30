@@ -2,14 +2,14 @@ Welcome to the GRP-6-2024-PROYINF wiki!
 
 Los elementos trabajados en INF-236 son los siguientes:
 
-* [Objetivos y Criterios de Éxito](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Objetivos-y-criterios-de-éxito)
-* [Actores Relevantes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Actores-Relevantes): Apartado para describir los usuarios que utilizan el programa.
-* [Diagrama de Contexto](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Diagrama-de-Contexto): Diagrama que ayuda a entender los fundamentos principales del programa.
-* [Modelo de Dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Modelo-de-dominio): Elaborar una relación a partir de los conceptos que se utilizarán en el programa.
-* [Diagramas de secuencia](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Diagramas-de-secuencia): Apartado que ilustra eventos de entrada y salida
+* [Objetivos y Criterios de Éxito](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-Objetivos-y-criterios-de-éxito)
+* [Actores Relevantes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-Actores-Relevantes): Apartado para describir los usuarios que utilizan el programa.
+* [Diagrama de Contexto](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-Diagrama-de-Contexto): Diagrama que ayuda a entender los fundamentos principales del programa.
+* [Modelo de Dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-Modelo-de-dominio): Elaborar una relación a partir de los conceptos que se utilizarán en el programa.
+* [Diagramas de secuencia](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-Diagramas-de-secuencia): Apartado que ilustra eventos de entrada y salida
 relacionados con el sistema en discusión.
-* [MVC](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/MVC): Patrón de diseño que trata de la separación de componentes de un sistema según su propósito.
-* [Resultados Finales](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Resultados-Finales): Apartado que muestra los últimos comentarios y apreciaciones respecto al desarrollo del proyecto.
+* [MVC](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-MVC): Patrón de diseño que trata de la separación de componentes de un sistema según su propósito.
+* [Resultados Finales](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/2024‐01-Resultados-Finales): Apartado que muestra los últimos comentarios y apreciaciones respecto al desarrollo del proyecto.
 
 Desde INF-225, se añaden las siguientes características:
 
