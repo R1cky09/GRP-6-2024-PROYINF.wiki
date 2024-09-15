@@ -1,4 +1,4 @@
-**Estimación de prioridades de historias de usuario**
+
 
 Para estimar las prioridades de desarrollo y aplicación de las historias de usuario, se utilizó el método de planning poker, donde el valor/número de las cartas fue basado en el ejemplo visto en clases con la secuencia de Fibonacci. El equipo también decidió que el número con el que se realizaba el consenso de estimación sería también el número para los Story Points. Siguiendo esa lógica, se tiene lo siguiente:
 
