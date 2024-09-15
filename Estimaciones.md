@@ -4,7 +4,7 @@ Para estimar las prioridades de desarrollo y aplicación de las historias de usu
 
 ---
 
-### HU001 - Cambio de brillo
+### [HU001 - Cambio de brillo](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario#1-hu001---cambio-de-brillo)
 
 **Estimación Inicial:**
 - Tomás Campusano: 5
@@ -18,7 +18,7 @@ El consenso final es 5, por lo tanto, se le asignan 5 Story Points a la **HU001*
 
 ---
 
-### HU002 - Aplicación de filtro de bordes
+### [HU002 - Aplicación de filtro de bordes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario#2-hu002---aplicaci%C3%B3n-de-filtro-de-bordes)
 
 **Estimación Inicial:**
 - Tomás Campusano: 8
@@ -32,7 +32,7 @@ El consenso queda en 8, pero tomando en consideración el tiempo necesario, se l
 
 ---
 
-### HU003 - Guardar configuración de visualización
+### [HU003 - Guardar configuración de visualización](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario#3-hu003---guardar-configuraciones-de-visualizaci%C3%B3n)
 
 **Estimación Inicial:**
 - Tomás Campusano: 3
@@ -44,7 +44,7 @@ Todo el equipo tiene un consenso general sobre esta historia de usuario en cuant
 
 ---
 
-### HU004 - Exportar imagen en varios formatos
+### [HU004 - Exportar imagen en varios formatos](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario#4-hu004---exportar-imagen-en-varios-formatos)
 
 **Estimación Inicial:**
 - Tomás Campusano: 1
