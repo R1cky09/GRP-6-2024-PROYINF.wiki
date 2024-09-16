@@ -1,1 +1,0 @@
-Todo lo realizado en 2024-01 respecto a Análisis y Diseño de Software
