@@ -3,32 +3,32 @@
 ### 1. HU001 - Cambio de brillo
 - **Descripción**: _Como_ usuario, _quiero_ ajustar el brillo de la imagen médica _para_ mejorar la visibilidad de ciertos detalles.
 - **Criterios de aceptación**:
-  - _Dado_ que estoy viendo una imagen, _cuando_ ajusto el control de brillo, _entonces_ la imagen cambia de acuerdo con el valor ajustado.
-  - _Dado_ que he realizado ajustes de brillo, _cuando_ reinicio la imagen, _entonces_ vuelve a los valores por defecto.
+  - _Dado_ un médico en iniciado en el programa, _cuando_ este tipo de usuario ajusta el control de brillo, _entonces_ la imagen solicitada y parametrizada cambia de acuerdo con el valor ajustado por el médico, adaptándose así a las necesidades de este.
+  - _Dado_ un usuario que ya haya realizado ajustes de brillo, _cuando_ se quiera reiniciar la imagen, _entonces_ esta vuelve a los valores por defecto, aumentando la eficacia del requerimiento.
 
 ### 2. HU002 - Aplicación de filtro de bordes
 - **Descripción**: _Como_ usuario, _quiero_ aplicar un filtro de bordes a la imagen médica _para_ identificar estructuras y contornos más claramente.
 - **Criterios de aceptación**:
-  - _Dado_ que estoy viendo una imagen, _cuando_ aplico el filtro de bordes, _entonces_ se resaltan los contornos principales.
-  - _Dado_ que el filtro está activado, _cuando_ lo desactivo, _entonces_ la imagen vuelve a su estado original.
+  - _Dado_ un médico en el programa con las imágenes a la vista, _cuando_ el filtro de bordes es activado, _entonces_ resaltan los contornos principales, ayudando al usuario a cumplir con lo requerido.
+  - _Dado_ un usuario con el filtro de bordes activado, _cuando_ se desactiva, _entonces_ esta imagen debe volver a su estado original para asistir con mas rapidez.
 
 ### 3. HU003 - Guardar configuraciones de visualización
 - **Descripción**: _Como_ usuario, _quiero_ poder guardar mis configuraciones personalizadas de visualización _para_ poder reutilizarlas en futuras sesiones.
 - **Criterios de aceptación**:
-  - _Dado_ que he ajustado configuraciones, _cuando_ guardo las configuraciones, _entonces_ se almacenan para futuras sesiones.
-  - _Dado_ que he guardado configuraciones, _cuando_ vuelvo a cargar la aplicación, _entonces_ puedo cargar mis configuraciones anteriores.
+  - _Dado_ un usuario inserto en el programa, _cuando_ modifique y guarde las configuraciones, _entonces_ se genera un guardado en el software para así el médico pueda retomar la sesión y no olvidar ni perder su avance.
+  - _Dado_ un usuario que haya guardado sus configuraciones, _cuando_ se requiera cargar la aplicación, _entonces_ sus configuraciones anteriores se reestablecerán al punto en el que las dejó guardadas, siendo así una ayuda mas eficaz a la hora de retomar un trabajo.
 
 ### 4. HU004 - Exportar imagen en varios formatos
 - **Descripción**: _Como_ usuario, _quiero_ poder exportar la imagen con las modificaciones aplicadas _para_ guardarla en diferentes formatos (JPEG, PNG, TIFF).
 - **Criterios de aceptación**:
-  - _Dado_ que tengo una imagen modificada, _cuando_ selecciono exportar, _entonces_ puedo elegir entre diferentes formatos de imagen.
-  - _Dado_ que he seleccionado un formato de exportación, _cuando_ confirmo, _entonces_ la imagen se guarda en el formato seleccionado.
+  - _Dado_ un usuario inserto en el programa, _cuando_ este tenga una imagen preparada para exportar, _entonces_ se pueda elegir entre diferentes formatos de imagen con el fin de ofrecerle comodidad al usuario.
+  - _Dado_ un usuario inserto en el programa, _cuando_ haya seleccionado el formato, _entonces_ el tipo de imagen se almacena correctamente dentro del sistema.
 
 ### 5. HU005 - Zoom dinámico
 - **Descripción**: _Como_ usuario, _quiero_ poder hacer zoom dinámico en áreas específicas de la imagen _para_ observar más detalles.
 - **Criterios de aceptación**:
-  - _Dado_ que estoy viendo una imagen, _cuando_ utilizo el control de zoom, _entonces_ puedo aumentar o disminuir el nivel de zoom en tiempo real.
-  - _Dado_ que estoy utilizando zoom, _cuando_ hago doble clic en la imagen, _entonces_ el zoom se reinicia al nivel original.
+  - _Dado_ un médico inserto en el programa con sus imágenes respectivas, _cuando_ está viendo una y utiliza el control de zoom, _entonces_ puede aumentar o disminuir el nivel de zoom en tiempo real, ayudando sustancialmente a ofrecer una vista dinámica de la imagen
+  - _Dado_ un médico inserto en el programa, _cuando_ en pleno zoom haga doble clic en la imagen, _entonces_ el zoom se reinicia al nivel original y se puede realizar otro enfoque a la acción.
 
 ---
 
