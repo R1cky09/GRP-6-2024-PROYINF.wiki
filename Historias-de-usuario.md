@@ -7,7 +7,7 @@
   - _Dado_ que he realizado ajustes de brillo, _cuando_ reinicio la imagen, _entonces_ vuelve a los valores por defecto.
 
 ### 2. HU002 - Aplicación de filtro de bordes
-- **Descripción**: _Como_ radiólogo, _quiero_ aplicar un filtro de bordes a la imagen médica _para_ identificar estructuras y contornos más claramente.
+- **Descripción**: _Como_ usuario, _quiero_ aplicar un filtro de bordes a la imagen médica _para_ identificar estructuras y contornos más claramente.
 - **Criterios de aceptación**:
   - _Dado_ que estoy viendo una imagen, _cuando_ aplico el filtro de bordes, _entonces_ se resaltan los contornos principales.
   - _Dado_ que el filtro está activado, _cuando_ lo desactivo, _entonces_ la imagen vuelve a su estado original.
