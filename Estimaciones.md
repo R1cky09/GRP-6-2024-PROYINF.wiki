@@ -7,28 +7,28 @@ Para estimar las prioridades de desarrollo y aplicación de las historias de usu
 ### [HU001 - Cambio de brillo](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario#1-hu001---cambio-de-brillo)
 
 **Estimación Inicial:**
-- Tomás Campusano: 5
-- Benjamín Vallejos: 5
-- Ricardo Reyes: 3
-- Daniel Ligeti: 5
+- Tomás Campusano: 2
+- Benjamín Vallejos: 3
+- Ricardo Reyes: 2
+- Daniel Ligeti: 3
 
-La discusión al respecto es que las personas que votaron 5 creen que es importante, pero consideran que ya se tiene la idea clara y el conocimiento necesario. En cambio, la persona que votó 3 cree que no es tan importante en comparación con las demás historias de usuario propuestas.
+En base a la retroalimentación se levantó nuevamente una discusión para conversar sobre la estimación de la historia de usuario, aplicada en base a la sobrestimación dada a conocer. Frente a esto, teniendo un consenso entre el equipo, se da paso a replantear la historia de usuario al ver que es una funcionalidad básica y que no debe ocuparse tanto esfuerzo para esto, 
 
-El consenso final es 5, por lo tanto, se le asignan 5 Story Points a la **HU001**.
+En un principio el valor dado fue de 5, pero con el cambio explicado anteriormente, el puntaje dado es de 2. En base a esto, se le asignan 2 Story Points a la **HU001**.
 
 ---
 
 ### [HU002 - Aplicación de filtro de bordes](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario#2-hu002---aplicaci%C3%B3n-de-filtro-de-bordes)
 
 **Estimación Inicial:**
-- Tomás Campusano: 8
-- Benjamín Vallejos: 8
-- Ricardo Reyes: 8
-- Daniel Ligeti: 13
+- Tomás Campusano: 5
+- Benjamín Vallejos: 6
+- Ricardo Reyes: 5
+- Daniel Ligeti: 7
 
-Las personas que votaron 8 creen que esta historia de usuario presenta una complejidad mayor, pero en cuanto a coste de horas-hombre no debería ser un inconveniente. Mientras que la persona que votó 13 considera que la importancia determinada requiere un esfuerzo considerable y un consumo de tiempo importante.
+Al generar una discusión debida a la sobrestimación de esta historia de usuario realizada previamente, se afirma esta y se debate respecto a la estimación nueva que debe tener. Frente a esto, si bien se destaca que de todos modos es una historia mas compleja que el resto, el esfuerzo no debería ser un valor muy alto a considerar.
 
-El consenso queda en 8, pero tomando en consideración el tiempo necesario, se le asignan 8 Story Points.
+El consenso queda en 6, pero destacando una complejidad mayor al resto, se le asignan 6 Story Points.
 
 ---
 
@@ -62,8 +62,8 @@ El consenso final es 1, y se le asigna 1 Story Point.
 
 | Historia de Usuario                            | Story Points |
 |------------------------------------------------|--------------|
-| HU002 - Aplicación de filtro de bordes         | 8 SP         |
-| HU001 - Cambio de brillo                       | 5 SP         |
+| HU002 - Aplicación de filtro de bordes         | 6 SP         |
 | HU003 - Guardar configuración de visualización | 3 SP         |
+| HU001 - Cambio de brillo                       | 2 SP         |
 | HU004 - Exportar imagen en varios formatos     | 1 SP         |
 
