@@ -89,13 +89,13 @@
 ## Registro del Trabajo
 
 - **Issue 1**: [HU006-Tarea 1] Implementar controles de zoom dinámico en la interfaz.
-  - _Comentario_: "Se implementaron los controles de zoom en la interfaz. Tiempo empleado: 2 horas."
+  - _Comentario_: "Se implementaron los controles de zoom en la interfaz. Tiempo empleado: 1 horas."
 
 - **Issue 2**: [HU006-Tarea 2] Conectar los controles de zoom con la visualización de imágenes.
-  - _Comentario_: "Los controles de zoom están ahora conectados con la visualización de la imagen DICOM. Tiempo empleado: 1 horas."
+  - _Comentario_: "Los controles de zoom están ahora conectados con la visualización de la imagen DICOM. Tiempo empleado: 0,5 horas."
 
 - **Issue 3**: [HU006-Tarea 3] Implementar el reinicio del zoom con doble clic.
-  - _Comentario_: "Añadida la funcionalidad de reinicio del zoom con doble clic. Tiempo empleado: 1 horas."
+  - _Comentario_: "Añadida la funcionalidad de reinicio del zoom con doble clic. Tiempo empleado: 0,5 horas."
 
 - **Issue 4**: [HU006-Tarea 4] Pruebas y ajustes del zoom dinámico.
   - _Comentario_: "Realizadas pruebas de funcionalidad en varias imágenes DICOM. Ajustes menores realizados. Tiempo empleado: 2 horas."
