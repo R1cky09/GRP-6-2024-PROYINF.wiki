@@ -24,7 +24,13 @@
   - _Dado_ un usuario inserto en el programa, _cuando_ este tenga una imagen preparada para exportar, _entonces_ se pueda elegir entre diferentes formatos de imagen con el fin de ofrecerle comodidad al usuario.
   - _Dado_ un usuario inserto en el programa, _cuando_ haya seleccionado el formato, _entonces_ el tipo de imagen se almacena correctamente dentro del sistema.
 
-### 5. HU005 - Zoom dinámico
+### 5. HU005 - Sistema de login
+- **Descripción**: _Como_ Médico (usuario), _quiero_ tener un sistema de login y tener una cuenta propia, _para_ tener mis estadísticas y privacidad a la hora de realizar las consultas.
+- **Criterios de aceptación**:
+  - _Dado_ un usuario inserto en el programa, _cuando_ este haya ingresado al software, _entonces_ exista la posibilidad de iniciar sesión para así tener un porcentaje mayor de privacidad y protección de datos a la hora de consultas.
+  - _Dado_ un usuario logeado en el sistema, _cuando_ se requiera desconectar, _entonces_ exista la chance de cerrar la sesión directamente, y así tener ese proceso cíclico de inicio-cierre de la cuenta.
+
+### 6. HU006 - Zoom dinámico
 - **Descripción**: _Como_ usuario, _quiero_ poder hacer zoom dinámico en áreas específicas de la imagen _para_ observar más detalles.
 - **Criterios de aceptación**:
   - _Dado_ un médico inserto en el programa con sus imágenes respectivas, _cuando_ está viendo una y utiliza el control de zoom, _entonces_ puede aumentar o disminuir el nivel de zoom en tiempo real, ayudando sustancialmente a ofrecer una vista dinámica de la imagen
@@ -34,13 +40,13 @@
 
 ## Historia de Usuario de Mayor Prioridad
 
-### HU seleccionada: HU005 - Zoom dinámico
+### HU seleccionada: HU006 - Zoom dinámico
 
 - **Justificación**: El zoom dinámico es una funcionalidad esencial en herramientas de visualización médica, ya que permite a los usuarios examinar áreas específicas con mayor detalle. Esto es crucial para la correcta interpretación de imágenes médicas, lo que tiene un impacto directo en la precisión diagnóstica.
 
 ---
 
-## Descomposición de HU005 en Tareas
+## Descomposición de HU006 en Tareas
 
 1. **Tarea 1**: Implementar controles de zoom dinámico en la interfaz.
    - _Descripción_: Crear los elementos de control en la interfaz para aumentar o disminuir el zoom.
@@ -62,14 +68,14 @@
 
 ## Registro del Trabajo
 
-- **Issue 1**: [HU005-Tarea 1] Implementar controles de zoom dinámico en la interfaz.
+- **Issue 1**: [HU006-Tarea 1] Implementar controles de zoom dinámico en la interfaz.
   - _Comentario_: "Se implementaron los controles de zoom en la interfaz. Tiempo empleado: 4 horas."
 
-- **Issue 2**: [HU005-Tarea 2] Conectar los controles de zoom con la visualización de imágenes.
+- **Issue 2**: [HU006-Tarea 2] Conectar los controles de zoom con la visualización de imágenes.
   - _Comentario_: "Los controles de zoom están ahora conectados con la visualización de la imagen DICOM. Tiempo empleado: 6 horas."
 
-- **Issue 3**: [HU005-Tarea 3] Implementar el reinicio del zoom con doble clic.
+- **Issue 3**: [HU006-Tarea 3] Implementar el reinicio del zoom con doble clic.
   - _Comentario_: "Añadida la funcionalidad de reinicio del zoom con doble clic. Tiempo empleado: 2 horas."
 
-- **Issue 4**: [HU005-Tarea 4] Pruebas y ajustes del zoom dinámico.
+- **Issue 4**: [HU006-Tarea 4] Pruebas y ajustes del zoom dinámico.
   - _Comentario_: "Realizadas pruebas de funcionalidad en varias imágenes DICOM. Ajustes menores realizados. Tiempo empleado: 3 horas."
