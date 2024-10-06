@@ -50,11 +50,11 @@
 
 1. **Tarea 1**: Implementar el sistema de registro de usuarios.
    - _Descripción_: Crear la funcionalidad a nivel de backend que permita a los usuarios crear una cuenta con credenciales seguras (nombre de usuario y contraseña).
-   - _Tiempo estimado_: 5 horas.
+   - _Tiempo estimado_: 2 horas.
 
 2. **Tarea 2**: Implementar el sistema de inicio/creación de sesión.
    - _Descripción_: Desarrollar la funcionalidad, a nivel de frontend, que permita a los usuarios iniciar sesión en el sistema utilizando sus credenciales, o por el otro lado crear una cuenta con credenciales impartidas por el usuario mismo.
-   - _Tiempo estimado_: 3 horas.
+   - _Tiempo estimado_: 2 horas.
 
 3. **Tarea 3**: Conectar el sistema de login con el frontend.
    - _Descripción_: Ligar y relacionar lo realizado a nivel de backend y frontend para levantar elementos de la interfaz de usuario para el login (formularios de usuario/contraseña) y la creación de cuentas.
@@ -62,7 +62,7 @@
 
 4. **Tarea 4**: Implementar la funcionalidad de cierre de sesión.
    - _Descripción_: Desarrollar la funcionalidad que permita a los usuarios cerrar sesión, eliminando cualquier token o sesión activa.
-   - _Tiempo estimado_: 2 horas.
+   - _Tiempo estimado_: 1 horas.
 
 ---
 
@@ -70,11 +70,11 @@
 
 1. **Tarea 1**: Implementar controles de zoom dinámico en la interfaz.
    - _Descripción_: Crear los elementos de control en la interfaz para aumentar o disminuir el zoom.
-   - _Tiempo estimado_: 4 horas.
+   - _Tiempo estimado_: 3 horas.
 
 2. **Tarea 2**: Conectar los controles de zoom con la visualización de imágenes.
    - _Descripción_: Integrar el zoom dinámico con la visualización de la imagen DICOM.
-   - _Tiempo estimado_: 6 horas.
+   - _Tiempo estimado_: 1 horas.
 
 3. **Tarea 3**: Implementar el reinicio del zoom con doble clic.
    - _Descripción_: Añadir funcionalidad para restablecer el nivel de zoom a su valor original al hacer doble clic en la imagen.
@@ -82,20 +82,20 @@
 
 4. **Tarea 4**: Pruebas y ajustes del zoom dinámico.
    - _Descripción_: Realizar pruebas en diferentes tipos de imágenes DICOM para asegurar la correcta funcionalidad del zoom.
-   - _Tiempo estimado_: 3 horas.
+   - _Tiempo estimado_: 2 horas.
 
 ---
 
 ## Registro del Trabajo
 
 - **Issue 1**: [HU006-Tarea 1] Implementar controles de zoom dinámico en la interfaz.
-  - _Comentario_: "Se implementaron los controles de zoom en la interfaz. Tiempo empleado: 4 horas."
+  - _Comentario_: "Se implementaron los controles de zoom en la interfaz. Tiempo empleado: 2 horas."
 
 - **Issue 2**: [HU006-Tarea 2] Conectar los controles de zoom con la visualización de imágenes.
-  - _Comentario_: "Los controles de zoom están ahora conectados con la visualización de la imagen DICOM. Tiempo empleado: 6 horas."
+  - _Comentario_: "Los controles de zoom están ahora conectados con la visualización de la imagen DICOM. Tiempo empleado: 1 horas."
 
 - **Issue 3**: [HU006-Tarea 3] Implementar el reinicio del zoom con doble clic.
-  - _Comentario_: "Añadida la funcionalidad de reinicio del zoom con doble clic. Tiempo empleado: 2 horas."
+  - _Comentario_: "Añadida la funcionalidad de reinicio del zoom con doble clic. Tiempo empleado: 1 horas."
 
 - **Issue 4**: [HU006-Tarea 4] Pruebas y ajustes del zoom dinámico.
-  - _Comentario_: "Realizadas pruebas de funcionalidad en varias imágenes DICOM. Ajustes menores realizados. Tiempo empleado: 3 horas."
+  - _Comentario_: "Realizadas pruebas de funcionalidad en varias imágenes DICOM. Ajustes menores realizados. Tiempo empleado: 2 horas."
