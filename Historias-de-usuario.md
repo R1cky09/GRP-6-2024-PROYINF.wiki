@@ -50,7 +50,7 @@
 
 1. **Tarea 1**: Implementar el sistema de registro de usuarios.
    - _Descripción_: Crear la funcionalidad a nivel de backend que permita a los usuarios crear una cuenta con credenciales seguras (nombre de usuario y contraseña).
-   - _Tiempo estimado_: 2 horas.
+   - _Tiempo estimado_: 3 horas.
 
 2. **Tarea 2**: Implementar el sistema de inicio/creación de sesión.
    - _Descripción_: Desarrollar la funcionalidad, a nivel de frontend, que permita a los usuarios iniciar sesión en el sistema utilizando sus credenciales, o por el otro lado crear una cuenta con credenciales impartidas por el usuario mismo.
