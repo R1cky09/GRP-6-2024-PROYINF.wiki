@@ -22,4 +22,5 @@ Desde INF-225, se añaden las siguientes características:
 * [Modelo de Dominio](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Modelo-de-Dominio): Se crea un nuevo modelo de dominio complementando a lo visto por última vez.
 * [Proceso Descrito por el Usuario](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Proceso-Descrito-para-el-Usuario): Se detalla a nivel de usuario el comportamiento del usuario final, logrando indagar vía dos etapas del proyecto.
 * [Historias de Usuario](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Historias-de-usuario): Se añaden nuevas historias de usuarios dependiendo de la las necesidades actuales del proyecto
-* [Estimaciones](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Estimaciones): Estimaciones realizadas por el equipo para el desarrollo del producto
+* [Estimaciones](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Estimaciones): Estimaciones realizadas por el equipo para el desarrollo del producto.
+* [Pruebas Unitarias](https://github.com/R1cky09/GRP-6-2024-PROYINF/wiki/Pruebas-Unitarias): Se levantan casos de prueba para analizar situaciones que pueden suceder dentro del ecosistema del proyecto en su funcionamiento.
