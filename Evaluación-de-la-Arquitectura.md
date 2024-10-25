@@ -33,49 +33,49 @@ Dentro de los concerns específicos y que mas recalca el texto, se destacan, **i
 
 # Trade-offs
 
-* Trade-off entre Facilidad de Uso y Flexibilidad del Sistema
+### Trade-off entre Facilidad de Uso y Flexibilidad del Sistema
 
--Descripción: Enfocarse en que el sistema sea altamente intuitivo y fácil de usar puede requerir simplificar la interfaz y el conjunto de herramientas disponibles al usuario, evitando sobrecargar la interfaz con muchas opciones avanzadas.
+* Descripción: Enfocarse en que el sistema sea altamente intuitivo y fácil de usar puede requerir simplificar la interfaz y el conjunto de herramientas disponibles al usuario, evitando sobrecargar la interfaz con muchas opciones avanzadas.
 
-Trade-off: Un enfoque en la facilidad de uso puede reducir la flexibilidad y configurabilidad del sistema, ya que ofrecer demasiadas opciones configurables podría complicar la interfaz y hacer que el sistema sea más difícil de utilizar para usuarios menos técnicos.
+* Trade-off: Un enfoque en la facilidad de uso puede reducir la flexibilidad y configurabilidad del sistema, ya que ofrecer demasiadas opciones configurables podría complicar la interfaz y hacer que el sistema sea más difícil de utilizar para usuarios menos técnicos.
 
--Riesgos asociado: 
+* Riesgos asociado: 
 
 1.-Pérdida de funcionalidad avanzada: Si se simplifica demasiado la interfaz, los usuarios más avanzados podrían encontrar que no tienen suficiente control o personalización sobre el sistema.
 
 2.-Falta de satisfacción del cliente: Si el cliente necesita herramientas avanzadas para manejar situaciones más complejas, la simplicidad de la interfaz podría limitar la funcionalidad deseada.
 
-* Trade-off entre Seguridad y Facilidad de Uso
+### Trade-off entre Seguridad y Facilidad de Uso
 
--Descripción: Incluir mecanismos para prevenir fallos y proteger la integridad de las imágenes (como control de acceso y auditorías) mejora la seguridad del sistema, lo cual es crítico en entornos médicos.
+* Descripción: Incluir mecanismos para prevenir fallos y proteger la integridad de las imágenes (como control de acceso y auditorías) mejora la seguridad del sistema, lo cual es crítico en entornos médicos.
 
--Trade-off: Sin embargo, aumentar la seguridad puede comprometer la facilidad de uso, ya que los usuarios podrían verse obligados a pasar por múltiples capas de autenticación o verificación para realizar tareas simples.
+* Trade-off: Sin embargo, aumentar la seguridad puede comprometer la facilidad de uso, ya que los usuarios podrían verse obligados a pasar por múltiples capas de autenticación o verificación para realizar tareas simples.
 
--Riesgo asociado: 
+* Riesgo asociado: 
 
 1.-Complicación de la experiencia de usuario: Si la seguridad añade demasiados pasos al flujo de trabajo del usuario, podría hacer que el sistema sea menos atractivo y más difícil de usar.
 
 2.-Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
 
-* Trade-off entre Velocidad de Desarrollo y Calidad del Código
+### Trade-off entre Velocidad de Desarrollo y Calidad del Código
 
--Descripción: Para cumplir con los plazos del proyecto, el equipo de desarrollo puede optar por acelerar el desarrollo priorizando la entrega rápida sobre la creación de un código altamente estructurado y mantenible.
+* Descripción: Para cumplir con los plazos del proyecto, el equipo de desarrollo puede optar por acelerar el desarrollo priorizando la entrega rápida sobre la creación de un código altamente estructurado y mantenible.
 
--Trade-off: Priorizar la velocidad de desarrollo puede sacrificar la calidad del código. Esto podría implicar menos tiempo dedicado a escribir pruebas, refactorización o implementación de prácticas de desarrollo sólido (por ejemplo, separación de preocupaciones, patrones de diseño adecuados, etc.).
+* Trade-off: Priorizar la velocidad de desarrollo puede sacrificar la calidad del código. Esto podría implicar menos tiempo dedicado a escribir pruebas, refactorización o implementación de prácticas de desarrollo sólido (por ejemplo, separación de preocupaciones, patrones de diseño adecuados, etc.).
 
-Riesgo asociado:
+* Riesgo asociado:
 
--Deuda técnica: La calidad del código puede degradarse, acumulando errores o problemas que resulten costosos y difíciles de solucionar en el futuro.
+1.- Deuda técnica: La calidad del código puede degradarse, acumulando errores o problemas que resulten costosos y difíciles de solucionar en el futuro.
 
--Difícil mantenibilidad: El código desorganizado o mal diseñado puede ser más difícil de entender y mantener, lo que aumentará los costos de mantenimiento a largo plazo.
+2.- Difícil mantenibilidad: El código desorganizado o mal diseñado puede ser más difícil de entender y mantener, lo que aumentará los costos de mantenimiento a largo plazo.
 
-* Trade-off entre Configurabilidad y Mantenibilidad
+### Trade-off entre Configurabilidad y Mantenibilidad
 
--Descripción: Al implementar opciones avanzadas de configuración (como la modificación de brillo, contraste, o mapas de colores), se logra un sistema altamente flexible que puede ajustarse a las necesidades de cada usuario.
+* Descripción: Al implementar opciones avanzadas de configuración (como la modificación de brillo, contraste, o mapas de colores), se logra un sistema altamente flexible que puede ajustarse a las necesidades de cada usuario.
 
--Trade-off: Cuantas más opciones de configuración se añadan, más difícil será mantener el sistema. Cada nueva opción debe ser testeada y soportada a lo largo del tiempo, lo que puede incrementar la deuda técnica.
+* Trade-off: Cuantas más opciones de configuración se añadan, más difícil será mantener el sistema. Cada nueva opción debe ser testeada y soportada a lo largo del tiempo, lo que puede incrementar la deuda técnica.
 
--Riesgo asociado:
+* Riesgo asociado:
 
 1.-Aumento de la deuda técnica: Mantener un sistema con demasiadas configuraciones puede aumentar los errores y problemas de compatibilidad a lo largo del tiempo, haciendo que el sistema sea más difícil de actualizar o modificar en el futuro.
 
