@@ -39,7 +39,7 @@ Dentro de los concerns específicos y que mas recalca el texto, se destacan, **i
 
 * Trade-off: Un enfoque en la facilidad de uso puede reducir la flexibilidad y configurabilidad del sistema, ya que ofrecer demasiadas opciones configurables podría complicar la interfaz y hacer que el sistema sea más difícil de utilizar para usuarios menos técnicos.
 
-* Riesgos asociado: 
+* Riesgos asociados: 
 
 1.-Pérdida de funcionalidad avanzada: Si se simplifica demasiado la interfaz, los usuarios más avanzados podrían encontrar que no tienen suficiente control o personalización sobre el sistema.
 
@@ -51,7 +51,7 @@ Dentro de los concerns específicos y que mas recalca el texto, se destacan, **i
 
 * Trade-off: Sin embargo, aumentar la seguridad puede comprometer la facilidad de uso, ya que los usuarios podrían verse obligados a pasar por múltiples capas de autenticación o verificación para realizar tareas simples.
 
-* Riesgo asociado: 
+* Riesgos asociados: 
 
 1.-Complicación de la experiencia de usuario: Si la seguridad añade demasiados pasos al flujo de trabajo del usuario, podría hacer que el sistema sea menos atractivo y más difícil de usar.
 
@@ -63,7 +63,7 @@ Dentro de los concerns específicos y que mas recalca el texto, se destacan, **i
 
 * Trade-off: Priorizar la velocidad de desarrollo puede sacrificar la calidad del código. Esto podría implicar menos tiempo dedicado a escribir pruebas, refactorización o implementación de prácticas de desarrollo sólido (por ejemplo, separación de preocupaciones, patrones de diseño adecuados, etc.).
 
-* Riesgo asociado:
+* Riesgos asociados:
 
 1.- Deuda técnica: La calidad del código puede degradarse, acumulando errores o problemas que resulten costosos y difíciles de solucionar en el futuro.
 
@@ -75,7 +75,7 @@ Dentro de los concerns específicos y que mas recalca el texto, se destacan, **i
 
 * Trade-off: Cuantas más opciones de configuración se añadan, más difícil será mantener el sistema. Cada nueva opción debe ser testeada y soportada a lo largo del tiempo, lo que puede incrementar la deuda técnica.
 
-* Riesgo asociado:
+* Riesgos asociados:
 
 1.-Aumento de la deuda técnica: Mantener un sistema con demasiadas configuraciones puede aumentar los errores y problemas de compatibilidad a lo largo del tiempo, haciendo que el sistema sea más difícil de actualizar o modificar en el futuro.
 
