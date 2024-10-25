@@ -33,7 +33,7 @@ Dentro de los concerns específicos y que mas recalca el texto, se destacan, **i
 
 # Trade-offs
 
-*Trade-off entre Facilidad de Uso y Flexibilidad del Sistema
+* Trade-off entre Facilidad de Uso y Flexibilidad del Sistema
 
 -Descripción: Enfocarse en que el sistema sea altamente intuitivo y fácil de usar puede requerir simplificar la interfaz y el conjunto de herramientas disponibles al usuario, evitando sobrecargar la interfaz con muchas opciones avanzadas.
 
@@ -45,7 +45,7 @@ Trade-off: Un enfoque en la facilidad de uso puede reducir la flexibilidad y con
 
 2.-Falta de satisfacción del cliente: Si el cliente necesita herramientas avanzadas para manejar situaciones más complejas, la simplicidad de la interfaz podría limitar la funcionalidad deseada.
 
-*Trade-off entre Seguridad y Facilidad de Uso
+* Trade-off entre Seguridad y Facilidad de Uso
 
 -Descripción: Incluir mecanismos para prevenir fallos y proteger la integridad de las imágenes (como control de acceso y auditorías) mejora la seguridad del sistema, lo cual es crítico en entornos médicos.
 
@@ -57,7 +57,7 @@ Trade-off: Un enfoque en la facilidad de uso puede reducir la flexibilidad y con
 
 2.-Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
 
-*Trade-off entre Velocidad de Desarrollo y Calidad del Código
+* Trade-off entre Velocidad de Desarrollo y Calidad del Código
 
 -Descripción: Para cumplir con los plazos del proyecto, el equipo de desarrollo puede optar por acelerar el desarrollo priorizando la entrega rápida sobre la creación de un código altamente estructurado y mantenible.
 
@@ -69,7 +69,7 @@ Riesgo asociado:
 
 -Difícil mantenibilidad: El código desorganizado o mal diseñado puede ser más difícil de entender y mantener, lo que aumentará los costos de mantenimiento a largo plazo.
 
-#Trade-off entre Configurabilidad y Mantenibilidad
+* Trade-off entre Configurabilidad y Mantenibilidad
 
 -Descripción: Al implementar opciones avanzadas de configuración (como la modificación de brillo, contraste, o mapas de colores), se logra un sistema altamente flexible que puede ajustarse a las necesidades de cada usuario.
 
