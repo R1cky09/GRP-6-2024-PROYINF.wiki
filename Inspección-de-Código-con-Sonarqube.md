@@ -26,6 +26,13 @@ Abordaremos el problema de seguridad relacionado con la **inyección de consulta
 
 3. _Mejora de la Calidad de Datos_: Al validar los datos antes de procesarlos, garantizamos que solo se manejen valores correctos y esperados, reduciendo posibles errores y aumentando la robustez del sistema.
 
+### Modificaciones y Adaptaciones de Código
+
+* Validación de Datos: Se utiliza express-validator para validar y sanitizar las entradas antes de procesarlas.
+* Manejo de Errores: Se maneja cualquier error de validación y se devuelve una respuesta con el detalle de los errores.
+* Verificación de Duplicados: Antes de guardar, se verifica si ya existe un registro con el mismo SOPInstanceUID.
+* Sanitización de Datos: Se extraen y sanitizan los datos antes de utilizarlos para evitar inyección NoSQL.
+
 # Problemática 2
 
 Esta problemática aborda lo siguiente: **Los elementos DOM no interactivos no deberían tener un controlador interactivo**
@@ -46,3 +53,10 @@ táctiles, permitiendo que el visualizador funcione tanto en dispositivos móvil
 2. Accesibilidad Mejorada: Se utilizaron atributos de accesibilidad como role="button", tabIndex={0}, y aria-label para que el componente sea navegable mediante teclado y accesible para usuarios de lectores de pantalla. Esto asegura que cualquier persona, independientemente de sus capacidades, pueda interactuar con el visualizador.
 
 3. Manejo de Interacción por Teclado: Se agregó el evento onKeyDown para permitir que el usuario pueda interactuar con el componente usando teclas como Enter o Espacio. Esto mejora la experiencia para usuarios que prefieren navegar con el teclado en lugar del ratón.
+
+### Modificaciones y Adaptaciones de Código
+
+* Se agrega un __role="button"__ , __tabIndex={0}__ y __aria-label__ al contenedor interactivo para mejorar la accesibilidad.
+* Se utiliza __htmlFor__ en las etiquetas de los controles para asociarlas correctamente con los inputs.
+* Existe soporte para eventos táctiles (onTouchStart, onTouchMove, onTouchEnd).
+* Se inicializa un evento __onKeyDown__ para permitir la interacción con las teclas **Enter** o **Espacio**.
