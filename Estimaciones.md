@@ -67,3 +67,11 @@ El consenso final es 1, y se le asigna 1 Story Point.
 | HU001 - Cambio de brillo                       | 2 SP         |
 | HU004 - Exportar imagen en varios formatos     | 1 SP         |
 
+
+---
+
+### Actualización de Estimaciones para Hito 5
+
+Dado las estimaciones entregadas en el hito 2, en pasadas evaluaciones se comentó bastante que ciertas historias de usuario estaban sobreestimadas y mal contextualizadas y redactadas. En base a esto, se dio el pase a modificar y rehacer estas estimaciones en el hito 3, las cuales son mucho mas realistas y adecuadas, siendo estas planificadas tras reuniones de equipo y creaciones de contextos.
+
+Es por esto, que no se considera modificar la estimación a las historias de usuario, ya que ya han sido modificadas una vez y reflejan de buena manera el tiempo que se invertirá en estos y su dificultad respectiva.
